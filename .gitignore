@@ -1,0 +1,26 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Generated dataset artifacts (too large for git — regenerate locally)
+stt/dataset/augmented/
+stt/stt_dataset_for_colab.zip
+stt/raw_data_for_colab.zip
+
+# Model checkpoints (generated during fine-tuning)
+stt/models/
+
+# Evaluation results
+stt/results/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
